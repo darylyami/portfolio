@@ -1,0 +1,166 @@
+:root {
+  --bg-start: #6a11cb;
+  --bg-end: #1f1f2e;
+  --text: #f0f0f5;
+  --muted: #bdbdd2;
+  --accent: #c58af9;
+  --card-bg: rgba(255,255,255,0.05);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(6px);
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.site-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 16px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+}
+.site-nav a:hover {
+  color: var(--text);
+  background: rgba(255,255,255,0.06);
+}
+.site-nav a.active {
+  color: var(--text);
+  background: rgba(255,255,255,0.12);
+}
+
+
+.experiences {
+  padding: 80px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.skill-card {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+.skill-card img {
+  width: 48px;
+  margin-bottom: 12px;
+}
+.skill-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+.skill-card p {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+
+.education h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.education-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.education-card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 16px;
+  transition: transform 0.2s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+}
+
+.education-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.education-card p {
+  font-size: 1rem;
+  color: var(--text);
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.education-card em {
+  color: var(--accent);
+  font-style: normal;
+  font-weight: 600;
+}
+
+
+
+
+
+.quote-center {
+  text-align: center;
+  padding: 60px 20px 0;
+}
+.quote-center blockquote {
+  font-size: 1.6rem;
+  color: var(--text);
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.9;
+  font-weight: 600;
+}
+
+
+.site-footer {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+
+@media (max-width: 900px) {
+  .section-title {
+    text-align: center;
+  }
+}
